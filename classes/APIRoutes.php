@@ -185,33 +185,6 @@ class APIRoutes
                     'module' => 'binshopsrest'
                 ]
             ],
-            'module-binshopsrest-resetpasswordemail' => [
-                'rule' => 'rest/resetpasswordemail',
-                'keywords' => [],
-                'controller' => 'resetpasswordemail',
-                'params' => [
-                    'fc' => 'module',
-                    'module' => 'binshopsrest'
-                ]
-            ],
-            'module-binshopsrest-resetpasswordcheck' => [
-                'rule' => 'rest/resetpasswordcheck',
-                'keywords' => [],
-                'controller' => 'resetpasswordcheck',
-                'params' => [
-                    'fc' => 'module',
-                    'module' => 'binshopsrest'
-                ]
-            ],
-            'module-binshopsrest-resetpasswordenter' => [
-                'rule' => 'rest/resetpasswordenter',
-                'keywords' => [],
-                'controller' => 'resetpasswordenter',
-                'params' => [
-                    'fc' => 'module',
-                    'module' => 'binshopsrest'
-                ]
-            ],
             'module-binshopsrest-resetpasswordbyemail' => [
                 'rule' => 'rest/resetpasswordbyemail',
                 'keywords' => [],
