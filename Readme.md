@@ -2,7 +2,7 @@
 <img src="https://www.binshops.com/assets/img/logo-medium.png?v=1.2"/>
 </div>
 
-# PrestaShop REST API Module
+# PrestaShop API - PrestaShop Headless API 
 Easily expose REST API endpoints for your Prestashop website. No configuration needed, just install and use it. 
 
 Powerful PrestaShop REST API for Headless Commerce. Build high-performance web and mobile applications using Next.js, Nuxt.js, React.js, Vue.js, Angular, Svelte, Flutter, React Native, Node.js, and other modern frontend technologies. Scale your PrestaShop store with an API-first approach.
