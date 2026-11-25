@@ -11,6 +11,14 @@ Powerful PrestaShop REST API for Headless Commerce. Build high-performance web a
 - [PrestaShop REST API Documentation](https://www.binshops.com/docs/ecommerce-api/prestashop-rest-api.html)
 - [Demo Download](https://www.binshops.com/prestashop-api)
 
+
+## 🎬 PrestaShop REST API – Complete Introduction & Feature Overview
+
+Watch our complete introduction to the PrestaShop REST API and discover its features, architecture, and capabilities.
+
+[![PrestaShop REST API – Complete Introduction & Feature Overview](https://img.youtube.com/vi/AsCaN22zlRM/maxresdefault.jpg)](https://www.youtube.com/watch?v=AsCaN22zlRM)
+
+
 ## [Officially Supported Version v6](https://addons.prestashop.com/en/website-performance/52062-rest-api-pro-for-front-applications-integrations.html)
 
 Compatible with PrestaShop 9.x, Attribute-based API routing support PHP8 and Symfony, API caching and many admin APIs and full front APIs and our support. 
