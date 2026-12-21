@@ -23,6 +23,15 @@ class BinshopsrestAddressModuleFrontController extends AbstractAuthRESTControlle
             $this->context->language->id
         );
 
+        if ($address->id_customer != $this->context->customer->id) {
+            $this->ajaxRender(json_encode([
+                'success' => true,
+                'code' => 301,
+                'message' => $this->trans("Address is not available", [], 'Modules.Binshopsrest.Address')
+            ]));
+            die;
+        }
+
         $this->ajaxRender(json_encode([
             'success' => true,
             'code' => 200,
